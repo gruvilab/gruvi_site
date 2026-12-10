@@ -12,6 +12,62 @@
 #  image: news_1.PNG
 #  
 
+- date: December 10, 2026
+  headline: >-
+    GrUVi at SIGGRAPH Asia 2026: Recap
+  text: >-
+    That's a wrap on <a href="https://asia.siggraph.org/2026/">SIGGRAPH Asia 2026</a> in <strong>Kuala Lumpur, Malaysia</strong> (December 1 to 4). GrUVi members presented <strong>five technical papers</strong>, <strong>two technical communications</strong>, and <strong>one poster</strong>, co-authored three more technical papers with collaborators, and co-organized <strong>two workshops</strong>. Every GrUVi-led project comes with open-source code. Here is our week in one short video.</p>
+    <figure class="news-video">
+    <video controls playsinline preload="metadata" poster="/images/newspic/siga2026/video_poster.jpg"><source src="/images/newspic/siga2026/gruvi_siga2026.mp4" type="video/mp4">Your browser does not support embedded video. <a href="/images/newspic/siga2026/gruvi_siga2026.mp4">Download the video</a>.</video>
+    <figcaption>GrUVi @ SIGGRAPH Asia 2026: every paper, poster and workshop in under three minutes.</figcaption>
+    </figure>
+    <h3 class="news-subhead">Technical papers</h3>
+    <ul class="left">
+    <li><a href="https://mingrui-zhao.github.io/Functionalization/">Functionalization via Structure Completion and Motion Rectification</a> (<a href="https://github.com/mingrui-zhao/Functionalization">code</a>)</li>
+    <li><a href="https://symtrellis.github.io/">SymTRELLIS: Symmetry-Enforced Voxel Latents for 3D Generation</a> (<a href="https://github.com/symtrellis/SymTRELLIS">code</a>, <a href="https://huggingface.co/spaces/quantaji/SymTRELLIS">demo</a>)</li>
+    <li><a href="https://switchsplat.github.io/">SwitchSplat: Learning Discrete Object States from Casually Captured Scenes</a> (<a href="https://github.com/theialab/switchsplat">code</a>)</li>
+    <li><a href="https://yaksoy.github.io/RecurrentHDR/">Recurrent Dynamic Range Extension</a> (<a href="https://github.com/compphoto/RecurrentHDR">code</a>)</li>
+    <li><a href="https://selective-image-analogy.github.io/">SIA: Selective Image Analogy</a> (<a href="https://github.com/alimohammadiamirhossein/selective-image-analogy">code</a>)</li>
+    </ul>
+    <div class="news-gallery">
+    <figure><img src="/images/newspic/siga2026/mr_talk.jpg" alt="Mingrui Zhao presenting Functionalization on stage" loading="lazy"><figcaption>Mingrui Zhao presents <em>Functionalization</em>: from looking right to working right.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/gd_talk.jpg" alt="Guangda Ji presenting SymTRELLIS" loading="lazy"><figcaption>Guangda Ji presents <em>SymTRELLIS</em>, symmetry-enforced 3D generation.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/yalda_talk.jpg" alt="Yalda Foroutan presenting SwitchSplat" loading="lazy"><figcaption>Yalda Foroutan presents <em>SwitchSplat</em>, object states from casual captures.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/seb_talk.jpg" alt="Sebastian Dille presenting Recurrent Dynamic Range Extension" loading="lazy"><figcaption>Sebastian Dille presents <em>Recurrent Dynamic Range Extension</em>.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/kian_talk.jpg" alt="Kian Izadpanah presenting SIA: Selective Image Analogy" loading="lazy"><figcaption>Kian Izadpanah presents <em>SIA: Selective Image Analogy</em>.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/sia_poster_w_ali.jpg" alt="Ali Mahdavi-Amiri next to the live SIA demo screen" loading="lazy"><figcaption><a href="https://www.sfu.ca/~amahdavi/">Ali Mahdavi-Amiri</a> with the live SIA demo.</figcaption></figure>
+    </div>
+    <p class="left">GrUVi members also co-authored <a href="https://mondalanindya.github.io/pages/ABACUS/">ABACUS</a> (TOG; Sauradip Nag), <a href="https://arxiv.org/abs/2608.22821">SiZeUp</a> (Hao (Richard) Zhang, with Shenzhen University), and <a href="https://research.nvidia.com/labs/dair/publication/dmp2026/">DMP</a> (Xue Bin Peng, with SNU and NVIDIA).</p>
+    <h3 class="news-subhead">Technical communications and poster</h3>
+    <ul class="left">
+    <li><a href="https://www.linasberesna.com/views/sigasia2026.html">Sensitivity as an Arbitrary Output Variable for Differentiable Rendering</a> (<a href="https://github.com/LinasBeres/sensitivity-aov">code</a>)</li>
+    <li><a href="https://www.linasberesna.com/views/sigasia2026-reslrb.html">Stochastic Graph Compression for Constant-Memory Differentiable Light Tracing</a> (<a href="https://github.com/LinasBeres/reslrb">code</a>)</li>
+    <li>Poster: <a href="https://yaksoy.github.io/VETI/">VETI: 3D-Guided Visual Effect Tuning on Images</a> (<a href="https://github.com/ducang/VETI">code</a>)</li>
+    </ul>
+    <h3 class="news-subhead">Workshops</h3>
+    <p class="left"><a href="https://agenticgraphics.github.io/">Agentic Graphics</a>, co-organized by Ruiqi Wang, Kai Wang and <a href="https://www.cs.sfu.ca/~haoz/">Hao (Richard) Zhang</a>, and <strong>Creative Machines, Creative Sketches: Generation, Evaluation, and Interaction in the Generative AI Era</strong>, co-organized by Jiyeon Han, Maham Tanveer, <a href="https://www.sfu.ca/~amahdavi/">Ali Mahdavi-Amiri</a> and Hao (Richard) Zhang.</p>
+    <div class="news-gallery">
+    <figure><img src="/images/newspic/siga2026/agentic_workshop_0.jpg" alt="A talk at the Agentic Graphics workshop" loading="lazy"><figcaption>A talk at the Agentic Graphics workshop.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/agentic_workshop1.jpg" alt="A full audience at the Agentic Graphics workshop" loading="lazy"><figcaption>A full house for Agentic Graphics.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/sketch_workshop1.jpg" alt="A speaker at the Creative Machines, Creative Sketches workshop" loading="lazy"><figcaption>On stage at Creative Machines, Creative Sketches.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/sketch_workshop_0.jpg" alt="Organizers and speakers of the Creative Machines, Creative Sketches workshop" loading="lazy"><figcaption>Organizers and speakers of Creative Machines, Creative Sketches.</figcaption></figure>
+    </div>
+    <h3 class="news-subhead">Graphics Night</h3>
+    <p class="left">Hao (Richard) Zhang joined the round-table discussion at Graphics Night, hosted by Meshy.ai and Jiangmen.</p>
+    <div class="news-gallery news-gallery--lead">
+    <figure><img src="/images/newspic/siga2026/meshy_talk1.jpg" alt="Round-table panel on stage at Graphics Night" loading="lazy"><figcaption>The Graphics Night round-table panel.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/meshy_talk.jpg" alt="A panelist speaking at Graphics Night" loading="lazy"><figcaption>Sharing perspectives on the panel.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/meshy_talk2.jpg" alt="Panelists in discussion at Graphics Night" loading="lazy"><figcaption>Discussion on stage.</figcaption></figure>
+    </div>
+    <h3 class="news-subhead">The team</h3>
+    <div class="news-gallery news-gallery--wide">
+    <figure><img src="/images/newspic/siga2026/group_photo1.jpg" alt="GrUVi members in front of the SIGGRAPH Asia 2026 backdrop" loading="lazy"><figcaption>GrUVi at the SIGGRAPH Asia 2026 backdrop.</figcaption></figure>
+    <figure><img src="/images/newspic/siga2026/gruvi_photo2.jpg" alt="GrUVi members at the convention centre with the Kuala Lumpur skyline behind" loading="lazy"><figcaption>GrUVi with the Kuala Lumpur skyline.</figcaption></figure>
+    </div>
+    <p>Thank you to everyone who came by our talks, poster and workshops. Till next time!
+  highlight: 1
+  image: siga2026/group_photo1.jpg
+
 - date: September 15, 2026
   headline: >-
     SIGGRAPH Asia 2026: GrUVi Forecast
@@ -55,9 +111,9 @@
     <p class="left"><strong>Main conference papers</strong></p>
     <ul class="left">
     <li><a href="https://arxiv.org/abs/2608.04210">PADFormer: Pose-agnostic Anomaly Detection from Sparse View Images</a> (oral)</li>
-    <li><a href="https://zvict.github.io/pointgt/">PointGT: Simultaneous Geometric and Textural Editing for Point-Based Representations</a></li>
+    <li><a href="https://zvict.github.io/pointgt/">PointGT: Simultaneous Geometry and Texture Editing for Point-Based Representations</a></li>
     <li><a href="https://zvict.github.io/p-core/">P-CORE: Self-Supervised Surface Consistency for Point-Based Neural Editing</a></li>
-    <li><a href="https://arxiv.org/abs/2407.00500">Tackling Misattribution in 3D Intrinsic Decomposition via Proximity Attention Point Rendering</a></li>
+    <li><a href="https://arxiv.org/abs/2407.00500">Intrinsic PAPR: Tackling Misattribution in 3D Intrinsic Decomposition via Proximity Attention Point Rendering</a></li>
     <li><a href="https://free-range-gaussians.github.io/">Free-Range Gaussians: Non-Grid-Aligned Generative 3D Gaussian Reconstruction</a></li>
     <li><a href="https://lessvrong.com/cs/nexels/">Nexels: Neurally-Textured Surfels for Real-Time Novel View Synthesis with Sparse Primitives</a></li>
     <li><a href="https://360anything.github.io/">360Anything: Geometry-Free Lifting of Images and Videos to 360&deg;</a></li>

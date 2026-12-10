@@ -60,6 +60,49 @@
     rail.addEventListener('scroll', updateRail, { passive: true });
     window.addEventListener('resize', updateRail);
     updateRail();
+
+    // Auto-rotation (rails marked data-rail-autoplay): one page every 7 s, back
+    // to the start after the last page. Pauses on hover, focus and hidden tabs;
+    // a click on an arrow restarts the wait. Off with reduced motion.
+    if (!rail.hasAttribute('data-rail-autoplay')) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var delay = 7000;
+    var timer = null;
+    var hovered = false;
+    var focused = false;
+    var advance = function () {
+      var end = rail.scrollWidth - rail.clientWidth;
+      if (end <= 2) return;
+      if (rail.scrollLeft >= end - 2) {
+        rail.scrollTo({ left: 0, behavior: 'smooth' });
+      } else {
+        rail.scrollBy({ left: rail.clientWidth, behavior: 'smooth' });
+      }
+    };
+    var stop = function () { clearInterval(timer); timer = null; };
+    var start = function () {
+      stop();
+      if (hovered || focused || document.hidden) return;
+      timer = setInterval(advance, delay);
+    };
+    section.addEventListener('mouseenter', function () { hovered = true; stop(); });
+    section.addEventListener('mouseleave', function () { hovered = false; start(); });
+    // Only keyboard focus pauses: a mouse click on an arrow leaves focus on it.
+    section.addEventListener('focusin', function (event) {
+      var target = event.target;
+      try { if (!target.matches(':focus-visible')) return; } catch (e) {}
+      focused = true;
+      stop();
+    });
+    section.addEventListener('focusout', function (event) {
+      if (event.relatedTarget && section.contains(event.relatedTarget)) return;
+      focused = false;
+      start();
+    });
+    document.addEventListener('visibilitychange', start);
+    previous.addEventListener('click', start);
+    next.addEventListener('click', start);
+    start();
   });
 
   // People page: select a lab to keep its members in colour and grey out everyone else.

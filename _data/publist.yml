@@ -55,6 +55,8 @@
   venue: SIGGRAPH Asia
   year: 2026
   highlight: 1
+  pdf: https://arxiv.org/abs/2611.33894
+  project_page: https://selective-image-analogy.github.io/
 
 - title: "SwitchSplat: Learning Discrete Object States from Casually Captured Scenes"
   image: switchsplat_siga26.jpg
@@ -94,10 +96,12 @@
 
 - title: "VETI: 3D-Guided Visual Effect Tuning on Images"
   image: zhao_siga26_veti.jpg
-  authors: Mingrui Zhao, Duc Anh Nguyen, Gnanavel Premnath, S. Mahdi H. Miangoleh, Sebastian Dille, Yağız Aksoy
+  authors: Mingrui Zhao, Duc Anh Nguyen, Gnanavel Premnath, Sebastian Dille, S. Mahdi H. Miangoleh, Yağız Aksoy
   venue: SIGGRAPH Asia (Poster)
   year: 2026
   highlight: 1
+  pdf: https://yaksoy.github.io/papers/SIGa26p-VETI.pdf
+  project_page: https://yaksoy.github.io/VETI/
   video: https://mingrui-zhao.github.io/assets/video/VETI_video.mp4
 
 - title: "PADFormer: Pose-agnostic Anomaly Detection from Sparse View Images"
@@ -109,13 +113,13 @@
   pdf: https://arxiv.org/abs/2608.04210
   project_page: 
 
-- title: "PointGT: Simultaneous Geometric and Textural Editing for Point-Based Representations"
+- title: "PointGT: Simultaneous Geometry and Texture Editing for Point-Based Representations"
   image: zhang_eccv26_pointgt.png
   authors: Yanshu Zhang, George Shramko, Pratul P. Srinivasan, Ke Li
   venue: ECCV
   year: 2026
   highlight: 1
-  pdf: 
+  pdf: https://arxiv.org/abs/2609.03341
   project_page: https://zvict.github.io/pointgt/
 
 - title: "P-CORE: Self-Supervised Surface Consistency for Point-Based Neural Editing"
@@ -124,17 +128,17 @@
   venue: ECCV
   year: 2026
   highlight: 1
-  pdf: 
+  pdf: https://arxiv.org/abs/2609.03349
   project_page: https://zvict.github.io/p-core/
 
-- title: "Tackling Misattribution in 3D Intrinsic Decomposition via Proximity Attention Point Rendering"
+- title: "Intrinsic PAPR: Tackling Misattribution in 3D Intrinsic Decomposition via Proximity Attention Point Rendering"
   image: moazeni_eccv26_intrinsicpapr.png
   authors: Alireza Moazeni, Shichong Peng, Yanshu Zhang, Chirag Vashist, Ke Li
   venue: ECCV
   year: 2026
   highlight: 1
   pdf: https://arxiv.org/abs/2407.00500
-  project_page: 
+  project_page: https://amoazeni75.github.io/Intrinsic-PAPR/
 
 - title: "Free-Range Gaussians: Non-Grid-Aligned Generative 3D Gaussian Reconstruction"
   image: shabanov_eccv26_freerange.png
@@ -181,14 +185,14 @@
   pdf: https://diglib.eg.org/items/d067fd6f-fe75-4cb9-97a2-6853098ae62a
   project_page: https://www.linasberesna.com/views/egsr2026.html
 
-- title: "HairPort: In-context 3D-aware Hair Import and Transfer for Single Images"
+- title: "HairPort: In-context 3D-aware Hair Import and Transfer for Images"
   image: heidari_sig26_hairport.gif
-  authors: Alireza Heidari, Amirhossein Alimohammadi, Wallace Michel Pinto Lira, Adi Bar-Lev, Ali Mahdavi-Amiri
+  authors: Alireza Heidari, Amirhossein Alimohammadi, Ali Mahdavi-Amiri
   venue: SIGGRAPH
   year: 2026
   highlight: 1
-  pdf: 
-  project_page: 
+  pdf: https://arxiv.org/abs/2606.12562
+  project_page: https://deepmancer.github.io/HairPort/
 
 - title: "Video Analysis and Generation via a Semantic Progress Function"
   image: metzer_sig26_video.gif
@@ -196,8 +200,8 @@
   venue: SIGGRAPH
   year: 2026
   highlight: 1
-  pdf: 
-  project_page: 
+  pdf: https://arxiv.org/abs/2604.22554
+  project_page: https://sagipolaczek.github.io/semantic-progress-function/
 
 - title: "HIL: Hybrid Imitation Learning for Dynamic Athletic Control"
   image: wang_tog26_hil.png
@@ -259,7 +263,7 @@
   venue: CVPR
   year: 2026
   highlight: 1
-  pdf: 
+  pdf: https://arxiv.org/abs/2605.24403
   project_page: https://3dlg-hcvc.github.io/artiverse/
 
 - title: "JRM: Joint Reconstruction Model for Multiple Objects without Alignment"
@@ -287,10 +291,10 @@
   year: 2026
   highlight: 1
   pdf: "https://arxiv.org/abs/2511.19995"
-  project_page: 
+  project_page: https://han-j-y.github.io/creward_prj/
 
 - title: "Semantic Foam: Unifying Spatial and Semantic Scene Decomposition"
-  image: sharafeldin_cvpr26_semantic_foam.mov
+  image: sharafeldin_cvpr26_semantic_foam.mp4
   authors: Amr Sharafeldin, Shrisudhan Govindarajan, Thomas Walker, Aryan Mikaeili, Daniel Rebain, Kwang Moo Yi, Andrea Tagliasacchi
   venue: CVPR (spotlight)
   year: 2026
@@ -299,7 +303,7 @@
   project_page: https://semanticfoam.github.io/
 
 - title: "MeshSplatting: Differentiable Rendering with Opaque Meshes"
-  image: held_cvpr26_meshsplatting.mov
+  image: held_cvpr26_meshsplatting.mp4
   authors: Jan Held, Sanghyun Son, Renaud Vandeghen, Daniel Rebain, Matheus Gadelha, Yi Zhou, Anthony Cioppa, Ming C. Lin, Marc Van Droogenbroeck, Andrea Tagliasacchi
   venue: CVPR (oral)
   year: 2026
@@ -308,7 +312,7 @@
   project_page: https://meshsplatting.github.io/
 
 - title: "Spherical Voronoi: Directional Appearance as a Differentiable Partition of the Sphere"
-  image: disario_cvpr26_spherical_voronoi.mov
+  image: disario_cvpr26_spherical_voronoi.mp4
   authors: Francesco Di Sario, Daniel Rebain, Dor Verbin, Marco Grangetto, Andrea Tagliasacchi
   venue: CVPR
   year: 2026
@@ -317,12 +321,12 @@
   project_page: https://sphericalvoronoi.github.io/
 
 - title: "ORBIT: Benchmarking SfM in the Wild with 360° Video"
-  image:
+  image: sabour_cvpr26_orbit.jpg
   authors: Sara Sabour, Richard Tucker, Marcus A. Brubaker, Saurabh Saxena, Junhwa Hur, Andrea Tagliasacchi, Deqing Sun, David J. Fleet, Richard Szeliski, Noah Snavely
   venue: CVPR
   year: 2026
   highlight: 1
-  pdf: https://cvpr.thecvf.com/virtual/2026/poster/38449
+  pdf: https://openaccess.thecvf.com/content/CVPR2026/papers/Sabour_ORBIT_Benchmarking_SfM_in_the_Wild_with_360deg_Video_CVPR_2026_paper.pdf
   project_page: 
 
 - title: "FluidGaussian: Propagating Simulation-Based Uncertainty Toward Functionally-Intelligent 3D Reconstruction"
@@ -332,7 +336,7 @@
   year: 2026
   highlight: 1
   pdf: https://arxiv.org/abs/2603.21356
-  project_page: 
+  project_page: https://autumnyq.github.io/FluidGaussian/
 
 - title: "HorizonWeaver: Generalizable Multi-Level Semantic Editing for Driving Scenes"
   image: soroco_cvpr26_horizonweaver.png
@@ -350,8 +354,8 @@
   venue: Eurographics STAR
   year: 2026
   highlight: 1
-  pdf: 
-  project_page: 
+  pdf: https://arxiv.org/abs/2606.00137
+  project_page: https://sairajk.github.io/neural-mesh-texturing/
 
 - title: "Robo-Saber: Generating and Simulating Virtual Reality Players"
   image: kim_eg26_robosaber.png
